@@ -1,0 +1,6 @@
+metric,value
+Merged games before history filter,15552
+Games kept after common 5-game history filter,14086
+Games dropped because one team lacked 5 prior games,1466
+Modeling date range,2008-10-23 to 2025-04-17
+Home-win rate in modeling data,0.555

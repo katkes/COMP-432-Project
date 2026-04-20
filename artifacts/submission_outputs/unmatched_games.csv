@@ -1,0 +1,85 @@
+Date,Home,Away,season_start,home_team,away_team
+2008-11-17,Toronto Maple Leafs,Boston Bruins,2008,TOR,BOS
+2009-03-21,Phoenix Coyotes,Vancouver Canucks,2008,ARI,VAN
+2011-10-15,Phoenix Coyotes,Winnipeg Jets,2011,ARI,WPG
+2011-10-18,Phoenix Coyotes,Chicago Blackhawks,2011,ARI,CHI
+2011-10-20,Phoenix Coyotes,Los Angeles Kings,2011,ARI,LAK
+2011-10-27,Phoenix Coyotes,New Jersey Devils,2011,ARI,NJD
+2011-11-03,Phoenix Coyotes,Nashville Predators,2011,ARI,NSH
+2011-11-05,Phoenix Coyotes,Edmonton Oilers,2011,ARI,EDM
+2011-11-23,Phoenix Coyotes,Anaheim Ducks,2011,ARI,ANA
+2011-11-25,Phoenix Coyotes,Vancouver Canucks,2011,ARI,VAN
+2011-11-26,Phoenix Coyotes,Dallas Stars,2011,ARI,DAL
+2011-12-03,Phoenix Coyotes,Philadelphia Flyers,2011,ARI,PHI
+2011-12-10,Phoenix Coyotes,Minnesota Wild,2011,ARI,MIN
+2011-12-15,Phoenix Coyotes,Edmonton Oilers,2011,ARI,EDM
+2011-12-17,Phoenix Coyotes,New York Rangers,2011,ARI,NYR
+2011-12-23,Phoenix Coyotes,St. Louis Blues,2011,ARI,STL
+2012-01-07,Phoenix Coyotes,New York Islanders,2011,ARI,NYI
+2012-01-16,Phoenix Coyotes,Colorado Avalanche,2011,ARI,COL
+2012-01-21,Phoenix Coyotes,Tampa Bay Lightning,2011,ARI,TBL
+2012-01-24,Phoenix Coyotes,Ottawa Senators,2011,ARI,OTT
+2012-01-31,Phoenix Coyotes,Anaheim Ducks,2011,ARI,ANA
+2012-02-04,Phoenix Coyotes,San Jose Sharks,2011,ARI,SJS
+2012-02-06,Phoenix Coyotes,Detroit Red Wings,2011,ARI,DET
+2012-02-11,Phoenix Coyotes,Chicago Blackhawks,2011,ARI,CHI
+2012-03-01,Phoenix Coyotes,Calgary Flames,2011,ARI,CGY
+2012-03-03,Phoenix Coyotes,Columbus Blue Jackets,2011,ARI,CBJ
+2012-03-10,Phoenix Coyotes,San Jose Sharks,2011,ARI,SJS
+2012-03-22,Phoenix Coyotes,Colorado Avalanche,2011,ARI,COL
+2012-03-25,Phoenix Coyotes,St. Louis Blues,2011,ARI,STL
+2012-03-29,Phoenix Coyotes,San Jose Sharks,2011,ARI,SJS
+2012-03-31,Phoenix Coyotes,Anaheim Ducks,2011,ARI,ANA
+2012-04-03,Phoenix Coyotes,Columbus Blue Jackets,2011,ARI,CBJ
+2013-01-20,Phoenix Coyotes,Chicago Blackhawks,2012,ARI,CHI
+2013-01-23,Phoenix Coyotes,Columbus Blue Jackets,2012,ARI,CBJ
+2013-01-26,Phoenix Coyotes,Los Angeles Kings,2012,ARI,LAK
+2013-01-28,Phoenix Coyotes,Nashville Predators,2012,ARI,NSH
+2013-02-02,Phoenix Coyotes,Dallas Stars,2012,ARI,DAL
+2013-02-04,Phoenix Coyotes,Minnesota Wild,2012,ARI,MIN
+2013-02-07,Phoenix Coyotes,Chicago Blackhawks,2012,ARI,CHI
+2013-02-16,Phoenix Coyotes,Columbus Blue Jackets,2012,ARI,CBJ
+2013-02-18,Phoenix Coyotes,Calgary Flames,2012,ARI,CGY
+2013-02-28,Phoenix Coyotes,Minnesota Wild,2012,ARI,MIN
+2013-03-07,Phoenix Coyotes,St. Louis Blues,2012,ARI,STL
+2013-03-09,Phoenix Coyotes,Dallas Stars,2012,ARI,DAL
+2013-03-12,Phoenix Coyotes,Los Angeles Kings,2012,ARI,LAK
+2013-03-21,Phoenix Coyotes,Vancouver Canucks,2012,ARI,VAN
+2013-03-25,Phoenix Coyotes,Detroit Red Wings,2012,ARI,DET
+2013-04-02,Phoenix Coyotes,Los Angeles Kings,2012,ARI,LAK
+2013-04-04,Phoenix Coyotes,Detroit Red Wings,2012,ARI,DET
+2013-04-06,Phoenix Coyotes,Colorado Avalanche,2012,ARI,COL
+2013-04-15,Phoenix Coyotes,San Jose Sharks,2012,ARI,SJS
+2013-04-24,Phoenix Coyotes,San Jose Sharks,2012,ARI,SJS
+2013-10-03,Phoenix Coyotes,New York Rangers,2013,ARI,NYR
+2013-10-19,Phoenix Coyotes,Detroit Red Wings,2013,ARI,DET
+2013-10-22,Phoenix Coyotes,Calgary Flames,2013,ARI,CGY
+2013-10-26,Phoenix Coyotes,Edmonton Oilers,2013,ARI,EDM
+2013-10-29,Phoenix Coyotes,Los Angeles Kings,2013,ARI,LAK
+2013-11-16,Phoenix Coyotes,Tampa Bay Lightning,2013,ARI,TBL
+2013-11-23,Phoenix Coyotes,Anaheim Ducks,2013,ARI,ANA
+2013-11-30,Phoenix Coyotes,Chicago Blackhawks,2013,ARI,CHI
+2013-12-12,Phoenix Coyotes,New York Islanders,2013,ARI,NYI
+2013-12-14,Phoenix Coyotes,Carolina Hurricanes,2013,ARI,CAR
+2014-01-02,Phoenix Coyotes,Columbus Blue Jackets,2013,ARI,CBJ
+2014-01-04,Phoenix Coyotes,Philadelphia Flyers,2013,ARI,PHI
+2014-01-07,Phoenix Coyotes,Calgary Flames,2013,ARI,CGY
+2014-01-09,Phoenix Coyotes,Minnesota Wild,2013,ARI,MIN
+2014-01-11,Phoenix Coyotes,Anaheim Ducks,2013,ARI,ANA
+2014-01-16,Phoenix Coyotes,Vancouver Canucks,2013,ARI,VAN
+2014-01-18,Phoenix Coyotes,New Jersey Devils,2013,ARI,NJD
+2014-01-20,Phoenix Coyotes,Toronto Maple Leafs,2013,ARI,TOR
+2014-01-28,Phoenix Coyotes,Los Angeles Kings,2013,ARI,LAK
+2014-01-30,Phoenix Coyotes,Buffalo Sabres,2013,ARI,BUF
+2014-02-01,Phoenix Coyotes,Pittsburgh Penguins,2013,ARI,PIT
+2014-02-04,Phoenix Coyotes,Dallas Stars,2013,ARI,DAL
+2014-02-07,Phoenix Coyotes,Chicago Blackhawks,2013,ARI,CHI
+2014-03-02,Phoenix Coyotes,St. Louis Blues,2013,ARI,STL
+2014-03-04,Phoenix Coyotes,Vancouver Canucks,2013,ARI,VAN
+2014-03-06,Phoenix Coyotes,Montreal Canadiens,2013,ARI,MTL
+2014-03-15,Phoenix Coyotes,Calgary Flames,2013,ARI,CGY
+2014-03-20,Phoenix Coyotes,Florida Panthers,2013,ARI,FLA
+2014-03-22,Phoenix Coyotes,Boston Bruins,2013,ARI,BOS
+2014-03-29,Phoenix Coyotes,Minnesota Wild,2013,ARI,MIN
+2014-04-12,Phoenix Coyotes,San Jose Sharks,2013,ARI,SJS
+2014-04-13,Phoenix Coyotes,Dallas Stars,2013,ARI,DAL

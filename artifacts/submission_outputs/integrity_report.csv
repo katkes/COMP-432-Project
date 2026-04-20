@@ -1,0 +1,4 @@
+check,status
+Merged games are unique by date/home/away,True
+Feature rows remain chronologically sorted,True
+Sampled history rows match leakage-safe recomputation with same-date games excluded,True

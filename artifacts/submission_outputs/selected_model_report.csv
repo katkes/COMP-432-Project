@@ -1,0 +1,6 @@
+model,selected_configuration
+Decision Tree,"max_depth=4, min_leaf=25"
+DummyClassifier,strategy=most_frequent
+Logistic Regression,C=0.10
+Random Forest,"n=150, depth=6, min_leaf=10"
+SVM,"RBF, C=0.50"

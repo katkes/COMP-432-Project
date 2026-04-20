@@ -1,0 +1,7 @@
+metric,value
+Kaggle regular-season games (2008-2025 seasons),15636
+MoneyPuck team-level rows after filtering,43216
+Games matched across both sources,15552
+Kaggle games dropped due to no MoneyPuck match,84
+Source score mismatches kept for advanced stats only,6
+Merge coverage,99.46%

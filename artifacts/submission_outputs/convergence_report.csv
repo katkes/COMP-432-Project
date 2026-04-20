@@ -1,0 +1,16 @@
+feature_set,model,configuration,max_iter,observed_iterations
+Baseline,DummyClassifier,strategy=most_frequent,,
+Baseline,Logistic Regression,C=0.10,2000.0,8.0
+Baseline,SVM,"RBF, C=0.50",-1.0,11170.0
+Baseline,Decision Tree,"max_depth=4, min_leaf=25",,
+Baseline,Random Forest,"n=150, depth=6, min_leaf=10",,
+Baseline + Momentum (3),DummyClassifier,strategy=most_frequent,,
+Baseline + Momentum (3),Logistic Regression,C=0.10,2000.0,13.0
+Baseline + Momentum (3),SVM,"RBF, C=0.50",-1.0,9651.0
+Baseline + Momentum (3),Decision Tree,"max_depth=4, min_leaf=25",,
+Baseline + Momentum (3),Random Forest,"n=150, depth=6, min_leaf=10",,
+Baseline + Momentum (5),DummyClassifier,strategy=most_frequent,,
+Baseline + Momentum (5),Logistic Regression,C=0.10,2000.0,10.0
+Baseline + Momentum (5),SVM,"RBF, C=0.50",-1.0,10348.0
+Baseline + Momentum (5),Decision Tree,"max_depth=4, min_leaf=25",,
+Baseline + Momentum (5),Random Forest,"n=150, depth=6, min_leaf=10",,
